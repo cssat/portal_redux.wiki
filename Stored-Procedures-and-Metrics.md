@@ -1,0 +1,29 @@
+There are a total of 47 procedures involved in transforming base DCYF data into our final metrics, excluding helper procedures, functions, and the measures themselves. There are a total of 14 metrics, some of which are not being used on the final site. Each metric has a group of tables to help quickly pull together results based on a number of different parameters.
+
+Groups of tables begins with a `prtl_` type table, and there are 3 cache tables built on that table: `cache_qry_param_`, `cache_---_params`, and `cache_---_aggr`.
+
+For example, the sp_ia_safety measure requires data from poc2ab, so the corresponding tables would be named the following:
+
+- `prtl_poc2ab`
+- `cache_poc2ab_aggr`
+- `cache_poc2ab_params`
+- `cache_qry_param_poc2ab`
+
+Here is a table of all the measures and their corresponding groups of tables:
+
+| table name | corresponding tables | 
+| ---------- | -------------------- | 
+| sp_ooh_reentry | pbcp5 | 
+| sp_ooh_wb_familysettings | pbcw3 | 
+| sp_ooh_wb_siblings | pbcw4 | 
+| sp_ooh_pit_counts | poc1ab | 
+| sp_ooh_outcomes | outcomes | 
+| sp_ooh_flow_entries_counts | poc1ab_entries | 
+| sp_ooh_flow_exits | poc1ab_exits | 
+| sp_ia_safety | poc2ab | 
+| sp_ia_trends_counts | poc2ab | 
+| sp_ihs_safety | poc3ab | 
+| sp_ihs_trends_counts | poc3ab | 
+| sp_refresh_table_p_lop_1 | --
+| sp_refresh_table_p_los_2 | --
+| sp_refresh_table_p_los_3 | --
