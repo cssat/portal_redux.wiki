@@ -9,4 +9,4 @@ Here is the run order for files in `upload-data`:
 1. `add-constraints` - adds constraints and rows to be filled during processing
 1. `update_last_dw_transfer` use script to update the cutoff_date to the date of the last datawarehouse transfer (cutoff_date is used in most subsequent procedures, so this step is very important)
 
-To further monitor the files in D: drive and tasks, (this Amazon doc)[https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/User.SQLServer.Options.S3-integration.html] should help.
+To further monitor the files in D: drive and tasks, [this Amazon doc](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/User.SQLServer.Options.S3-integration.html) should help.
