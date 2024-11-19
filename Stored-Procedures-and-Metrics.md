@@ -11,19 +11,19 @@ For example, the sp_ia_safety measure requires data from poc2ab, so the correspo
 
 Here is a table of all the measures and their corresponding groups of tables:
 
-| table name | corresponding tables | 
+| measure | procedure name | corresponding tables | 
 | ---------- | -------------------- | 
-| sp_ooh_reentry | pbcp5 | 
-| sp_ooh_wb_familysettings | pbcw3 | 
-| sp_ooh_wb_siblings | pbcw4 | 
-| sp_ooh_pit_counts | poc1ab | 
-| sp_ooh_outcomes | outcomes | 
-| sp_ooh_flow_entries_counts | poc1ab_entries | 
-| sp_ooh_flow_exits | poc1ab_exits | 
-| sp_ia_safety | poc2ab | 
-| sp_ia_trends_counts | poc2ab | 
-| sp_ihs_safety | poc3ab | 
-| sp_ihs_trends_counts | poc3ab | 
-| sp_refresh_table_p_lop_1 | --
-| sp_refresh_table_p_los_2 | --
-| sp_refresh_table_p_los_3 | --
+| Re-Entering Out-of-Home Care | sp_ooh_reentry | pbcp5 | 
+| Placements in Family Settings | sp_ooh_wb_familysettings | pbcw3 | 
+| Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings | pbcw4 | 
+| Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | poc1ab | 
+| Permanency Outcomes (Cohort) | sp_ooh_outcomes | outcomes | 
+| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | poc1ab_entries | 
+| Permanency Counts | sp_ooh_flow_exits | poc1ab_exits | 
+| Screened-In Re-Reports | sp_ia_safety | poc2ab | 
+| Investigations & Assessments (Count) | sp_ia_trends_counts | poc2ab | 
+| -- | sp_ihs_safety | poc3ab | 
+| -- | sp_ihs_trends_counts | poc3ab | 
+| -- | sp_refresh_table_p_lop_1 | -- |
+| -- | sp_refresh_table_p_los_2 | -- |
+| -- | sp_refresh_table_p_los_3 | -- |
