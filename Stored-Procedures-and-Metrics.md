@@ -1,4 +1,4 @@
-There are a total of 48 procedures involved in transforming base DCYF data into our final metrics, excluding helper procedures, functions, and the measures themselves. There are a total of 14 metrics, some of which are not being used on the final site. Each metric has a group of tables to help quickly pull together results based on a number of different parameters.
+There are a total of 46 procedures involved in transforming base DCYF data into our final metrics, excluding helper procedures, functions, and the measures themselves. There are a total of 14 metrics, some of which are not being used on the final site. Each metric has a group of tables to help quickly pull together results based on a number of different parameters.
 
 Groups of tables begins with a `prtl_` type table, and there are 3 cache tables built on that table: `cache_qry_param_`, `cache_---_params`, and `cache_---_aggr`.
 
