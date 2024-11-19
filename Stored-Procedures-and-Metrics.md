@@ -12,7 +12,7 @@ For example, the sp_ia_safety measure requires data from poc2ab, so the correspo
 Here is a table of all the measures and their corresponding groups of tables:
 
 | measure | procedure name | corresponding tables | 
-| ---------- | -------------------- | 
+| ------- | ---------- | -------------------- | 
 | Re-Entering Out-of-Home Care | sp_ooh_reentry | pbcp5 | 
 | Placements in Family Settings | sp_ooh_wb_familysettings | pbcw3 | 
 | Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings | pbcw4 | 
