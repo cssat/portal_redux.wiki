@@ -2,7 +2,7 @@ There are a total of 46 procedures involved in transforming base DCYF data into 
 
 Groups of tables begins with a `prtl_` type table, and there are 3 cache tables built on that table: `cache_qry_param_`, `cache_---_params`, and `cache_---_aggr`.
 
-For example, the sp_ia_safety measure requires data from poc2ab, so the corresponding tables would be named the following:
+For example, the sp_ia_trends_counts measure requires data from poc2ab, so the corresponding tables would be named the following:
 
 - `prtl_poc2ab`
 - `cache_poc2ab_aggr`
