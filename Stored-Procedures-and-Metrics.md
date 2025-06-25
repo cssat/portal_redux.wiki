@@ -20,7 +20,7 @@ Here is a table of all the measures and their corresponding groups of tables:
 | Permanency Outcomes (Cohort) | sp_ooh_outcomes | outcomes | 
 | Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | poc1ab_entries | 
 | Permanency Counts | sp_ooh_flow_exits | poc1ab_exits | 
-| Screened-In Re-Reports | sp_ia_safety | poc2ab | 
+| Screened-In Re-Reports | sp_ia_safety | pbcs2 | 
 | Investigations & Assessments (Count) | sp_ia_trends_counts | poc2ab | 
 | -- | sp_ihs_safety | poc3ab | 
 | -- | sp_ihs_trends_counts | poc3ab | 
