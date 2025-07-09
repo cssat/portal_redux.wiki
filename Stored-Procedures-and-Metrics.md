@@ -11,19 +11,32 @@ For example, the sp_ia_trends_counts measure requires data from poc2ab, so the c
 
 Here is a table of all the measures and their corresponding groups of tables:
 
-| measure | procedure name | corresponding tables | 
-| ------- | ---------- | -------------------- | 
-| Re-Entering Out-of-Home Care | sp_ooh_reentry | pbcp5 | 
-| Placements in Family Settings | sp_ooh_wb_familysettings | pbcw3 | 
-| Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings | pbcw4 | 
-| Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | poc1ab | 
-| Permanency Outcomes (Cohort) | sp_ooh_outcomes | outcomes | 
-| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | poc1ab_entries | 
-| Permanency Counts | sp_ooh_flow_exits | poc1ab_exits | 
-| Screened-In Re-Reports | sp_ia_safety | pbcs2 | 
-| Investigations & Assessments (Count) | sp_ia_trends_counts | poc2ab | 
-| -- | sp_ihs_safety | poc3ab | 
-| -- | sp_ihs_trends_counts | poc3ab | 
+| measure | procedure name | corresponding tables |
+| ------- | ---------- | -------------------- |
+| Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | %%% |
+| Children in Out-of-Home Care (Rate) | sp_ooh_pit_rates | %%% |
+| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | %%% |
+| Entering Out-of-Home Care (Rate) | sp_ooh_flow_entries_rates | %%% |
+| Investigations & Assessments (Count) | sp_ia_trends_counts | %%% |
+| Investigations & Assessments (Rate) | sp_ia_trends_rates | %%% |
+| Permanency Counts | sp_ooh_flow_exits | %%% |
+| Permanency Outcomes (Cohort) | sp_ooh_outcomes | %%% |
+| Placements in Family Settings | sp_ooh_wb_familysettings | %%% |
+| Re-Entering Out-of-Home Care | sp_ooh_reentry | %%% |
+| Screened-In Re-Reports | sp_ia_safety | %%% |
+| Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings_pvt | %%% |
+|  |  |
+| Re-Entering Out-of-Home Care | sp_ooh_reentry | pbcp5 |
+| Placements in Family Settings | sp_ooh_wb_familysettings | pbcw3 |
+| Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings | pbcw4 |
+| Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | poc1ab |
+| Permanency Outcomes (Cohort) | sp_ooh_outcomes | outcomes |
+| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | poc1ab_entries |
+| Permanency Counts | sp_ooh_flow_exits | poc1ab_exits |
+| Screened-In Re-Reports | sp_ia_safety | pbcs2 |
+| Investigations & Assessments (Count) | sp_ia_trends_counts | poc2ab |
+| -- | sp_ihs_safety | poc3ab |
+| -- | sp_ihs_trends_counts | poc3ab |
 | -- | sp_refresh_table_p_lop_1 | -- |
 | -- | sp_refresh_table_p_los_2 | -- |
 | -- | sp_refresh_table_p_los_3 | -- |
