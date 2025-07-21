@@ -14,7 +14,7 @@ Here is a table of all the measures and their corresponding groups of tables:
 | measure | procedure name | corresponding tables |
 | ------- | ---------- | -------------------- |
 | Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | poc1ab |
-| Children in Out-of-Home Care (Rate) | sp_ooh_pit_rates | %%% |
+| Children in Out-of-Home Care (Rate) | sp_ooh_pit_rates | poc1ab |
 | Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | %%% |
 | Entering Out-of-Home Care (Rate) | sp_ooh_flow_entries_rates | %%% |
 | Investigations & Assessments (Count) | sp_ia_trends_counts | %%% |
