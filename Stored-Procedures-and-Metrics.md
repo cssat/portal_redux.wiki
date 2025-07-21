@@ -15,8 +15,8 @@ Here is a table of all the measures and their corresponding groups of tables:
 | ------- | ---------- | -------------------- |
 | Children in Out-of-Home Care (Count) | sp_ooh_pit_counts | poc1ab |
 | Children in Out-of-Home Care (Rate) | sp_ooh_pit_rates | poc1ab |
-| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | %%% |
-| Entering Out-of-Home Care (Rate) | sp_ooh_flow_entries_rates | %%% |
+| Entering Out-of-Home Care (Count) | sp_ooh_flow_entries_counts | poc1ab_entries |
+| Entering Out-of-Home Care (Rate) | sp_ooh_flow_entries_rates | poc1ab_entries |
 | Investigations & Assessments (Count) | sp_ia_trends_counts | %%% |
 | Investigations & Assessments (Rate) | sp_ia_trends_rates | %%% |
 | Permanency Counts | sp_ooh_flow_exits | %%% |
