@@ -25,9 +25,8 @@ Here is a table of all the measures and their corresponding groups of tables:
 | Re-Entering Out-of-Home Care | sp_ooh_reentry | pbcp5 |
 | Screened-In Re-Reports | sp_ia_safety | pbcs2 |
 | Siblings Placed Together (By Number of Siblings) | sp_ooh_wb_siblings_pvt | pbcw4 |
-|  |  |
-| -- | sp_ihs_safety | poc3ab |
-| -- | sp_ihs_trends_counts | poc3ab |
-| -- | sp_refresh_table_p_lop_1 | -- |
-| -- | sp_refresh_table_p_los_2 | -- |
-| -- | sp_refresh_table_p_los_3 | -- |
+| -- | sp_ihs_safety (deprecated) | poc3ab |
+| -- | sp_ihs_trends_counts (deprecated) | poc3ab |
+| -- | sp_refresh_table_p_lop_1 (deprecated) | -- |
+| -- | sp_refresh_table_p_los_2 (deprecated) | -- |
+| -- | sp_refresh_table_p_los_3 (deprecated) | -- |
