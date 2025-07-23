@@ -30,3 +30,5 @@ Here is a table of all the measures and their corresponding groups of tables:
 | -- | sp_refresh_table_p_lop_1 (deprecated) | -- |
 | -- | sp_refresh_table_p_los_2 (deprecated) | -- |
 | -- | sp_refresh_table_p_los_3 (deprecated) | -- |
+
+[This airtable](https://airtable.com/app9VOYq621FXlqoE/tblwvAvxrf95oLQ9o/viw37xru1lfzexBRM?blocks=hide) helps keep track of progress to build these tables and measures.
